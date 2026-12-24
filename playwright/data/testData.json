@@ -1,0 +1,8 @@
+{
+  "lockedUser": "locked_out_user",
+  "lockedMessage": "Sorry, this user has been locked out.",
+  "invalidPassword": "wrong_password",
+  "invalidMessage": "Username and password do not match",
+  "products": ["Sauce Labs Backpack", "Sauce Labs Bike Light"],
+  "customer": { "firstName": "Test", "lastName": "User", "postalCode": "75500" }
+}
