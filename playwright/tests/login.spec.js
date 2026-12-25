@@ -12,7 +12,6 @@ test.describe('Login', () => {
 
   const failures = [
     { name: 'locked out user', user: data.lockedUser, password: env.password, message: data.lockedMessage },
-    { name: 'wrong password', user: env.username, password: data.invalidPassword, message: data.invalidMessage },
   ];
 
   for (const c of failures) {

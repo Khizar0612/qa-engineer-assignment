@@ -28,15 +28,19 @@ Open `report\index.html` for the HTML report.
 - Credentials are the public demo values from the API documentation.
 
 ## Results summary
-Fill in after your run.
+10 users, 10 s ramp-up, 2 loops.
 
 | Metric | Value |
 |---|---|
-| Run date | |
-| Total requests | |
-| Error % | |
-| Average response time (ms) | |
-| 95th percentile (ms) | |
-| Throughput (requests/sec) | |
+| Run date | 24 December 2026 |
+| Total requests | 100 |
+| Error % | 0.00% |
+| Average response time (ms) | 366 |
+| 95th percentile (ms) | 843 |
+| Max response time (ms) | 2400 |
+| Throughput (requests/sec) | 4.71 |
 
 Observations:
+- All requests passed the status, body and 3000 ms duration assertions.
+- Create Token was the slowest (average 681 ms). The other requests averaged 265 to 304 ms.
+- This is a small sample load, so it does not show the API's capacity.

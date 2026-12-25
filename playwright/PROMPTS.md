@@ -1,6 +1,9 @@
-# AI usage
-Tool: Claude (Anthropic)
+# AI-Assisted Development: 
 
-## Part 2
-1. "What you recommand Playwright with Java or JS?"
-2. "what's remaiing move please" (Claude generated the framework files)
+**Tool:** Claude
+
+Develop a test automation framework for https://www.saucedemo.com on Playwright with JS. Automate key flows such as login, products, cart, and checkout, following best practices for code structure, test data, assertions, and reporting. Include a README with setup and execution instructions.
+
+## Contribution
+- Claude: first draft of the framework code and README.
+- Me: environment setup, test execution, verification and GitHub publishing.

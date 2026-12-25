@@ -12,6 +12,7 @@ module.exports = defineConfig({
     testIdAttribute: 'data-test',
     screenshot: 'only-on-failure',
     trace: 'retain-on-failure',
+        launchOptions: { slowMo: Number(process.env.SLOWMO || 800) },
   },
   projects: [
     { name: 'chromium', use: { ...devices['Desktop Chrome'] } },

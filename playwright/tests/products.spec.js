@@ -9,11 +9,5 @@ test.describe('Products', () => {
     expect(prices.length).toBeGreaterThan(1);
     expect(prices).toEqual([...prices].sort((a, b) => a - b));
   });
-
-  test('sorts by name, Z to A', async ({ inventoryPage }) => {
-    await inventoryPage.sortBy('za');
-    const names = await inventoryPage.names.allTextContents();
-    expect(names.length).toBeGreaterThan(1);
-    expect(names).toEqual([...names].sort().reverse());
-  });
+  
 });

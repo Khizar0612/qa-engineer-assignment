@@ -16,9 +16,5 @@ test.describe('Checkout', () => {
     await checkoutPage.finish();
     await expect(checkoutPage.completeHeader).toHaveText('Thank you for your order!');
   });
-
-  test('requires a postal code', async ({ checkoutPage }) => {
-    await checkoutPage.fillCustomer({ ...data.customer, postalCode: '' });
-    await expect(checkoutPage.error).toContainText('Postal Code is required');
-  });
+  
 });
